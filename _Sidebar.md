@@ -1,6 +1,7 @@
 ### PALMER Wiki
 
 - [Home](Home)
+- [Full README (Verbatim)](Full-README)
 - [Installation](Installation)
 - [Quickstart](Quickstart)
 - [Parameters](Parameters)
