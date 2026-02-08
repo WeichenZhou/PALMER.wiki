@@ -1,5 +1,3 @@
-# Changelog
-
 **Ver2.3.2** Feb.7nd.2026! PALMER2.3.2
 
 * Fixed a rare bug for reading the same cigar from different reads/contigs.
