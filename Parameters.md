@@ -1,8 +1,8 @@
 # Parameters
 
-Required:
+## Required
 
-```
+```text
 --input
          aligned long-read sequencing BAM file with directory path
 
@@ -25,9 +25,9 @@ Required:
          chromosome name for PALMER to run. !!The chromosome names should be consistent with the ones in the reference genome version!! e.g. for GRCh37, to run PALMER on chromosome1, the option should be '1', while for GRCh38 it should be 'chr1'
 ```
 
-Optional:
+## Optional
 
-```
+```text
 --start (default: Null)
          start position in the genome for PALMER to run (default is null). !!It should go with --end if assigned
 

@@ -2,10 +2,8 @@
 
 ## Required resources
 
-```
- htslib development headers (pkg-config detectable, e.g., libhts-dev or htslib-devel)
- ncbi-blast++/2.10.0  ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ (Lower version will introduce fatal bugs.)
-```
+- htslib development headers (pkg-config detectable, e.g., libhts-dev or htslib-devel)
+- ncbi-blast++/2.10.0 ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ (Lower version will introduce fatal bugs.)
 
 ## Installing htslib
 
@@ -13,10 +11,10 @@ PALMER uses htslib directly from C++; please install htslib **before** running `
 
 Common options:
 
-* Ubuntu/Debian: `sudo apt-get install libhts-dev`
-* CentOS/RHEL/Fedora: `sudo yum install htslib-devel`
-* Homebrew (macOS): `brew install htslib`
-* Conda: `conda install -c bioconda htslib`
+- Ubuntu/Debian: `sudo apt-get install libhts-dev`
+- CentOS/RHEL/Fedora: `sudo yum install htslib-devel`
+- Homebrew (macOS): `brew install htslib`
+- Conda: `conda install -c bioconda htslib`
 
 From source (https://github.com/samtools/htslib):
 
