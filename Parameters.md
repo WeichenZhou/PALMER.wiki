@@ -1,7 +1,5 @@
 # Parameters
 
-### Parameters
-
 Required:
 
 ```
@@ -20,7 +18,7 @@ Required:
 --type (options: LINE, ALU, SVA, HERVK, or CUSTOMIZED (if you want to set up your customized sequence))
          type of MEIs or other kinds of insertions to detect
 
---mode (options: raw, or asm)      
+--mode (options: raw, or asm)
          type of input sequencing to be processed (raw: raw nanopore/PacBio-sub reads; asm: assembled contigs)
 
 --chr (default: ALL (for whole genome, not recommended); options: chromosome1, chromosome2, ...chromosomeY)
@@ -33,9 +31,9 @@ Optional:
 --start (default: Null)
          start position in the genome for PALMER to run (default is null). !!It should go with --end if assigned
 
---end (default: Null)      
+--end (default: Null)
          end position in the genome for PALMER to run (default is null). !!It should go with --start if assigned
-            
+
 --custom_seq (default: Null)
          .fasta file with the directory path to customize your insertion finding. e.g., NUMTs, MEIs in other species.
 
