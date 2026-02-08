@@ -1,5 +1,3 @@
-# Parameters
-
 ## Required
 
 ```text

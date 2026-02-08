@@ -1,5 +1,3 @@
-# Installation
-
 ## Required resources
 
 - htslib development headers (pkg-config detectable, e.g., libhts-dev or htslib-devel)

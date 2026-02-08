@@ -1,5 +1,3 @@
-# Quickstart
-
 ## Download and Install
 
 Install htslib headers/libraries so that `pkg-config --cflags --libs htslib` succeeds.
