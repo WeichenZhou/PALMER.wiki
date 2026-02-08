@@ -1,5 +1,3 @@
-# Output Files
-
 We have several outputs: `sample_calls.txt`, `sample_all_reads_output.txt`, `sample_TSD_reads_output.txt`, and `sample_integrated.vcf`. If you required the genotyping module with "--GT 1", then there will be a fifth output `sample_calls_genotyped.txt`.
 
 - `sample_calls.txt` is the summary for all non-reference insertion calls.

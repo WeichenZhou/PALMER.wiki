@@ -1,5 +1,3 @@
-# Recommendations
-
 - Please use ncbi-blast++/2.10.0 for better efficiency than other versions. Otherwise, please use `export BLAST_USAGE_REPORT=0` and add it to your shell config (.bashrc / .zshrc) for persistent behavior.
 - Resource: to run PALMER on chr1/GRCh38, calling would cost ~24 CPU hours (LINE-1/GRCh37), ~28 CPU hours (Alu), or ~4 CPU hours (SVA), for 8 GB running memory minimum.
 - Please run PALMER in parallel in separate chromosomes.
