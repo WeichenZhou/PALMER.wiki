@@ -6,7 +6,7 @@
 - PALMER utilizes multi-threads for runs and outputs calls with consensus sequence and genotype (use caution) in VCF.
 - For MEIs, it characterizes hallmark features within MEIs, including TSD motifs, 5' inverted sequence, 5' or 3' transduction sequence, polyA-tail, and reports sequences for each high-confidence candidate insertion. The ideal structure of an MEI event would be 5’-TSD-(5'TransD)-(5'inverted)-MEI-polyA-(3'TransD-polyA)-TSD-3’.
 
-## The most recent version is 2.3.3. See [Changelog](Changelog)
+- The most recent version is 2.3.3. See [Changelog](Changelog)
 
 ## Wiki Organization
 
