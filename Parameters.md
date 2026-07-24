@@ -47,8 +47,11 @@
 --GT (default: 0, still under development & use caution)
         optional genotyping toggle; keep 0 to skip genotyping or set to 1 to run the genotype likelihood module before VCF generation
 
---len_custom_seq (MUST set up when activating TSD_finding for CUSTOMIZED insertion, otherwise CLOSED)
+--len_custom_seq (optional; required only for CUSTOMIZED + TSD_finding + --3end_require 1)
          integer value for the length of your customized sequence WITHOUT polyA tract
+
+--3end_require (optional, default: 0)
+         set to 1 to enforce the customized sequence 3' end requirement in CUSTOMIZED + TSD_finding mode; keep 0 to disable the customized qstart cap
 
 --L_len (default: 25bp)
          the minimum length of putative LINE-1 aligned to L1.3 sequences

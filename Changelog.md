@@ -1,6 +1,8 @@
 **Ver2.3.4** Jul.24th.2026. PALMER2.3.4
 
 * Quick patch for a bug of numt under-calling.
+* Small update for CUSTOMIZED insertion filtering.
+* Added `--3end_require` option.
 
 **Ver2.3.3** Feb.9nd.2026! PALMER2.3.3
 
