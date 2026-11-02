@@ -3,6 +3,7 @@
 * Fixed missing supporting-read records and counts when TSD finding is disabled.
 * Fixed rebuilding after changes to pipeline scripts.
 * Fixed duplicate go-through counts and negative segmental support counts.
+* Require HTSlib 1.24 or newer and check its version before compiling.
 
 **Ver2.3.4** Jul.24th.2026. PALMER2.3.4
 
