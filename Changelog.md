@@ -4,6 +4,8 @@
 * Small update for CUSTOMIZED insertion filtering.
 * Added `--3end_require` option.
 
+[Download PALMER 2.3.4 source code (.zip)](https://github.com/WeichenZhou/PALMER/archive/30146b918b2fc9a0a3eaf2e6e7978f3a0dd74367.zip)
+
 **Ver2.3.3** Feb.9nd.2026! PALMER2.3.3
 
 * Quick patch for a fatal bug.
