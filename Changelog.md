@@ -1,3 +1,8 @@
+**Ver2.3.5** Unreleased
+
+* Fixed missing supporting-read records and counts when TSD finding is disabled.
+* Fixed rebuilding after changes to pipeline scripts.
+
 **Ver2.3.4** Jul.24th.2026. PALMER2.3.4
 
 * Quick patch for a bug of numt under-calling.

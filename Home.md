@@ -1,4 +1,4 @@
-# PALMER Ver2.3
+# PALMER Ver2.3.5
 
 - PALMER detects non-reference MEIs (LINE, Alu, SVA, and HERVK) and other insertions (e.g., NUMTs, HPV insertions) from the genomic DNA.
 - PALMER detects non-reference germline and somatic insertion signals of your interest.
