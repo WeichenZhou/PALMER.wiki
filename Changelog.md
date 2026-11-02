@@ -5,6 +5,8 @@
 * Fixed duplicate go-through counts and negative segmental support counts.
 * Require HTSlib 1.24 or newer and check its version before compiling.
 
+[Download PALMER 2.3.5 source code (.zip)](https://github.com/WeichenZhou/PALMER/archive/b33bad5af2b2465fe80f6748648a205dbdc0da83.zip)
+
 **Ver2.3.4** Jul.24th.2026. PALMER2.3.4
 
 * Quick patch for a bug of numt under-calling.
