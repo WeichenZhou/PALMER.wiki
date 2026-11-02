@@ -26,3 +26,13 @@ sudo make install
 ```
 
 After installing, verify that `pkg-config --libs htslib` returns linker flags (for example, `-lhts`) before building PALMER.
+
+## Download and Install
+
+Install htslib headers/libraries so that `pkg-config --cflags --libs htslib` succeeds.
+
+```bash
+git clone https://github.com/WeichenZhou/PALMER.git
+cd PALMER
+make
+```
